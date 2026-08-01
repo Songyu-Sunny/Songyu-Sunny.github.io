@@ -101,7 +101,7 @@ a:focus-visible {
   padding: 5px 11px;
   color: #fff;
   background: var(--teal);
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   font-weight: 750;
   letter-spacing: 0.14em;
 }
@@ -174,7 +174,7 @@ nav a:hover {
 
 nav span {
   color: var(--coral);
-  font-size: 0.66rem;
+  font-size: 0.78rem;
   font-weight: 750;
   letter-spacing: 0.08em;
 }
@@ -212,7 +212,7 @@ p {
 .eyebrow,
 .section-kicker {
   color: var(--teal);
-  font-size: 0.73rem;
+  font-size: 0.82rem;
   font-weight: 750;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -231,29 +231,12 @@ p {
 
 .hero h2 {
   max-width: 720px;
-  margin: 17px 0 25px;
+  margin: 13px 0 20px;
   font-family: Charter, Georgia, "Times New Roman", serif;
-  font-size: clamp(2.8rem, 5.2vw, 4.65rem);
-  font-weight: 500;
-  line-height: 1.02;
-  letter-spacing: -0.045em;
-}
-
-.hero h2 em {
-  position: relative;
-  color: var(--teal);
-  font-weight: inherit;
-}
-
-.hero h2 em::after {
-  position: absolute;
-  z-index: -1;
-  right: -3px;
-  bottom: 5px;
-  left: -3px;
-  height: 0.22em;
-  background: #f1cdbc;
-  content: "";
+  font-size: clamp(2.35rem, 4vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
 }
 
 .hero-copy {
@@ -342,7 +325,7 @@ p {
 .research-grid p {
   position: relative;
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: 0.94rem;
   line-height: 1.55;
 }
 
@@ -358,7 +341,7 @@ p {
 
 .path-label {
   color: var(--teal);
-  font-size: 0.74rem;
+  font-size: 0.82rem;
   font-weight: 750;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -366,7 +349,7 @@ p {
 
 .academic-path time {
   color: var(--coral);
-  font-size: 0.75rem;
+  font-size: 0.84rem;
   font-weight: 700;
   letter-spacing: 0.05em;
 }
@@ -374,7 +357,7 @@ p {
 .academic-path div p {
   margin-top: 3px;
   color: var(--muted);
-  font-size: 0.84rem;
+  font-size: 0.91rem;
 }
 
 .academic-path strong {
@@ -408,7 +391,7 @@ h2 {
   flex: 0 0 auto;
   padding-bottom: 3px;
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
 }
 
 .count-link strong {
@@ -428,7 +411,7 @@ h2 {
   gap: 10px;
   margin: 38px 0 15px;
   color: var(--ink);
-  font-size: 0.78rem;
+  font-size: 0.86rem;
   font-weight: 750;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -449,7 +432,7 @@ h2 {
   color: var(--teal);
   background: var(--mint);
   border-radius: 50%;
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   letter-spacing: 0;
 }
 
@@ -474,7 +457,7 @@ h2 {
   grid-row: 1 / span 3;
   color: #a3aeaa;
   font-family: Georgia, serif;
-  font-size: 0.75rem;
+  font-size: 0.83rem;
   content: counter(papers, decimal-leading-zero);
 }
 
@@ -501,13 +484,13 @@ h2 {
   grid-column: 2;
   margin-top: 4px;
   color: #536260;
-  font-size: 0.86rem;
+  font-size: 0.93rem;
   line-height: 1.48;
 }
 
 .publication-item .venue {
   color: var(--muted);
-  font-size: 0.79rem;
+  font-size: 0.87rem;
   font-weight: 650;
   letter-spacing: 0.025em;
 }
@@ -523,7 +506,7 @@ abbr {
   color: #7a432e;
   background: #fae2d8;
   border-radius: 999px;
-  font-size: 0.66rem;
+  font-size: 0.78rem;
   font-weight: 750;
   letter-spacing: 0.04em;
   vertical-align: 1px;
@@ -552,7 +535,7 @@ abbr {
   display: block;
   margin-bottom: 22px;
   color: rgba(255, 255, 255, 0.72);
-  font-size: 0.76rem;
+  font-size: 0.84rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -572,7 +555,7 @@ abbr {
 .award-list small {
   margin-top: 6px;
   opacity: 0.76;
-  font-size: 0.74rem;
+  font-size: 0.83rem;
   line-height: 1.4;
 }
 
@@ -582,7 +565,7 @@ footer {
   padding-top: 22px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 0.86rem;
 }
 
 @media (max-width: 800px) {
@@ -630,7 +613,7 @@ footer {
   }
 
   .hero h2 {
-    font-size: clamp(2.65rem, 10vw, 4rem);
+    font-size: clamp(2.3rem, 8vw, 3rem);
   }
 }
 
@@ -656,7 +639,7 @@ footer {
     right: -6px;
     bottom: 9px;
     padding: 3px 7px;
-    font-size: 0.55rem;
+    font-size: 0.78rem;
   }
 
   .identity h1 {
@@ -669,18 +652,18 @@ footer {
   }
 
   .identity .chinese-name {
-    font-size: 0.78rem;
+    font-size: 0.86rem;
   }
 
   .contact-list {
     gap: 7px;
-    font-size: 0.78rem;
+    font-size: 0.84rem;
   }
 
   nav {
     justify-content: space-between;
     gap: 7px 9px;
-    font-size: 0.78rem;
+    font-size: 0.84rem;
   }
 
   nav span {
@@ -693,7 +676,7 @@ footer {
 
   .hero h2 {
     margin: 13px 0 21px;
-    font-size: clamp(2.45rem, 13vw, 3.4rem);
+    font-size: clamp(2.15rem, 10vw, 2.7rem);
   }
 
   .hero-copy {
