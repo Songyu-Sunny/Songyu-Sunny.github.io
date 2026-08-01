@@ -9,9 +9,13 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <div class="top-rule" aria-hidden="true"></div>
     <div class="page-shell">
       <aside class="profile" aria-label="Profile">
-        <img class="portrait" src="assets/songyu-sun.webp" alt="Portrait of Songyu Sun" width="900" height="1125">
+        <div class="portrait-frame">
+          <img class="portrait" src="assets/songyu-sun.webp" alt="Portrait of Songyu Sun" width="900" height="1125">
+          <span>AI × EDA</span>
+        </div>
 
         <header class="identity">
           <h1>Songyu Sun</h1>
@@ -20,49 +24,78 @@
         </header>
 
         <ul class="contact-list" aria-label="Contact links">
-          <li><a href="mailto:sunsyu@zju.edu.cn">Email</a></li>
-          <li><a href="https://scholar.google.com/citations?user=aql2lokAAAAJ&amp;hl=en">Google Scholar</a></li>
-          <li><a href="https://github.com/Songyu-Sunny">GitHub</a></li>
+          <li><a href="mailto:sunsyu@zju.edu.cn">Email <span>↗</span></a></li>
+          <li><a href="https://scholar.google.com/citations?user=aql2lokAAAAJ&amp;hl=en">Scholar <span>↗</span></a></li>
+          <li><a href="https://github.com/Songyu-Sunny">GitHub <span>↗</span></a></li>
         </ul>
 
         <nav aria-label="Page sections">
-          <a href="#about">About</a>
-          <a href="#education">Education</a>
-          <a href="#publications">Publications</a>
-          <a href="#awards">Awards</a>
+          <a href="#about"><span>01</span> About</a>
+          <a href="#research"><span>02</span> Research</a>
+          <a href="#publications"><span>03</span> Publications</a>
+          <a href="#awards"><span>04</span> Recognition</a>
         </nav>
       </aside>
 
       <main>
-        <section id="about">
-          <h2>About Me</h2>
-          <p>
-            I am a direct-entry Ph.D. student at Zhejiang University, advised by
-            <a href="https://person.zju.edu.cn/en/chengzhuo">Professor Cheng Zhuo</a>.
-            My research focuses on <strong>AI for electronic design automation (EDA)</strong>,
-            particularly learning-based methods for signal and power integrity analysis,
+        <section class="hero" id="about">
+          <p class="eyebrow">AI for Electronic Design Automation</p>
+          <h2>Learning to make chip design <em>faster</em> and more reliable.</h2>
+          <p class="hero-copy">
+            I develop learning-based methods for signal and power integrity analysis,
             physical verification, and efficient modeling of complex electronic systems.
           </p>
+          <p class="hero-bio">
+            I am a direct-entry Ph.D. student at Zhejiang University, advised by
+            <a href="https://person.zju.edu.cn/en/chengzhuo">Professor Cheng Zhuo</a>.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="https://scholar.google.com/citations?user=aql2lokAAAAJ&amp;hl=en">Explore my publications <span>↗</span></a>
+            <a href="mailto:sunsyu@zju.edu.cn">sunsyu@zju.edu.cn</a>
+          </div>
         </section>
 
-        <section id="education">
-          <h2>Education</h2>
-          <div class="timeline-row">
-            <time>2023.09–Present</time>
-            <p><strong>Ph.D. Student</strong><br>Zhejiang University</p>
+        <section id="research">
+          <div class="section-kicker"><span>02</span> Current focus</div>
+          <div class="research-grid">
+            <article>
+              <span class="research-number">01</span>
+              <h3>Signal &amp; Power Integrity</h3>
+              <p>Data-driven analysis for high-speed interconnects and power delivery networks.</p>
+            </article>
+            <article>
+              <span class="research-number">02</span>
+              <h3>Intelligent Modeling</h3>
+              <p>Efficient learning-based surrogates for complex electronic systems.</p>
+            </article>
+            <article>
+              <span class="research-number">03</span>
+              <h3>Physical Verification</h3>
+              <p>Machine-learning-assisted workflows for scalable sign-off and validation.</p>
+            </article>
           </div>
-          <div class="timeline-row">
-            <time>2019.09–2023.06</time>
-            <p><strong>Undergraduate Studies</strong><br>Zhejiang University</p>
+
+          <div class="academic-path" aria-label="Academic background">
+            <p class="path-label">Academic path</p>
+            <div>
+              <time>2023–Present</time>
+              <p><strong>Ph.D. Student</strong>, Zhejiang University</p>
+            </div>
+            <div>
+              <time>2019–2023</time>
+              <p><strong>Undergraduate Studies</strong>, Zhejiang University</p>
+            </div>
           </div>
         </section>
 
         <section id="publications">
           <div class="section-heading">
-            <h2>Publications</h2>
-            <a href="https://scholar.google.com/citations?user=aql2lokAAAAJ&amp;hl=en">Google Scholar</a>
+            <div>
+              <div class="section-kicker"><span>03</span> Research output</div>
+              <h2>Publications</h2>
+            </div>
+            <a class="count-link" href="https://scholar.google.com/citations?user=aql2lokAAAAJ&amp;hl=en"><strong>17</strong> publications <span>↗</span></a>
           </div>
-          <p class="section-note">17 publications</p>
 
           <h3>Journal Articles <span>6</span></h3>
           <ol class="publication-list">
@@ -163,11 +196,12 @@
         </section>
 
         <section id="awards">
+          <div class="section-kicker"><span>04</span> Recognition</div>
           <h2>Honors &amp; Awards</h2>
           <ul class="award-list">
-            <li><time>2025</time><span>National Scholarship for Graduate Students, 2024–2025 Academic Year</span></li>
-            <li><time>2024</time><span>Best Paper Award, ASP-DAC</span></li>
-            <li><time>2022</time><span>Best Paper Award, ICITES</span></li>
+            <li><time>2025</time><span><strong>National Scholarship</strong><small>Graduate Students · 2024–2025 Academic Year</small></span></li>
+            <li><time>2024</time><span><strong>Best Paper Award</strong><small>ASP-DAC</small></span></li>
+            <li><time>2022</time><span><strong>Best Paper Award</strong><small>ICITES</small></span></li>
           </ul>
         </section>
 
