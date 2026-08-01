@@ -101,7 +101,7 @@ a:focus-visible {
   padding: 5px 11px;
   color: #fff;
   background: var(--teal);
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   font-weight: 750;
   letter-spacing: 0.14em;
 }
@@ -139,7 +139,7 @@ a:focus-visible {
   margin: 21px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 0.84rem;
+  font-size: 0.92rem;
 }
 
 .contact-list a {
@@ -156,7 +156,7 @@ nav {
   display: grid;
   gap: 5px;
   margin-top: 26px;
-  font-size: 0.86rem;
+  font-size: 0.94rem;
 }
 
 nav a {
@@ -174,7 +174,7 @@ nav a:hover {
 
 nav span {
   color: var(--coral);
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   font-weight: 750;
   letter-spacing: 0.08em;
 }
@@ -212,7 +212,7 @@ p {
 .eyebrow,
 .section-kicker {
   color: var(--teal);
-  font-size: 0.82rem;
+  font-size: 0.9rem;
   font-weight: 750;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -229,14 +229,8 @@ p {
   color: var(--coral);
 }
 
-.hero h2 {
-  max-width: 720px;
-  margin: 13px 0 20px;
-  font-family: Charter, Georgia, "Times New Roman", serif;
-  font-size: clamp(2.35rem, 4vw, 3.2rem);
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.025em;
+.hero .eyebrow {
+  margin-bottom: 18px;
 }
 
 .hero-copy {
@@ -258,7 +252,7 @@ p {
   gap: 13px 25px;
   align-items: center;
   margin-top: 28px;
-  font-size: 0.9rem;
+  font-size: 0.96rem;
 }
 
 .primary-link {
@@ -325,7 +319,7 @@ p {
 .research-grid p {
   position: relative;
   color: var(--muted);
-  font-size: 0.94rem;
+  font-size: 1rem;
   line-height: 1.55;
 }
 
@@ -341,7 +335,7 @@ p {
 
 .path-label {
   color: var(--teal);
-  font-size: 0.82rem;
+  font-size: 0.9rem;
   font-weight: 750;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -349,7 +343,7 @@ p {
 
 .academic-path time {
   color: var(--coral);
-  font-size: 0.84rem;
+  font-size: 0.92rem;
   font-weight: 700;
   letter-spacing: 0.05em;
 }
@@ -357,7 +351,7 @@ p {
 .academic-path div p {
   margin-top: 3px;
   color: var(--muted);
-  font-size: 0.91rem;
+  font-size: 0.96rem;
 }
 
 .academic-path strong {
@@ -391,7 +385,7 @@ h2 {
   flex: 0 0 auto;
   padding-bottom: 3px;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: 0.96rem;
 }
 
 .count-link strong {
@@ -411,7 +405,7 @@ h2 {
   gap: 10px;
   margin: 38px 0 15px;
   color: var(--ink);
-  font-size: 0.86rem;
+  font-size: 0.94rem;
   font-weight: 750;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -432,7 +426,7 @@ h2 {
   color: var(--teal);
   background: var(--mint);
   border-radius: 50%;
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   letter-spacing: 0;
 }
 
@@ -457,7 +451,7 @@ h2 {
   grid-row: 1 / span 3;
   color: #a3aeaa;
   font-family: Georgia, serif;
-  font-size: 0.83rem;
+  font-size: 0.9rem;
   content: counter(papers, decimal-leading-zero);
 }
 
@@ -484,13 +478,13 @@ h2 {
   grid-column: 2;
   margin-top: 4px;
   color: #536260;
-  font-size: 0.93rem;
+  font-size: 1rem;
   line-height: 1.48;
 }
 
 .publication-item .venue {
   color: var(--muted);
-  font-size: 0.87rem;
+  font-size: 0.94rem;
   font-weight: 650;
   letter-spacing: 0.025em;
 }
@@ -506,7 +500,7 @@ abbr {
   color: #7a432e;
   background: #fae2d8;
   border-radius: 999px;
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   font-weight: 750;
   letter-spacing: 0.04em;
   vertical-align: 1px;
@@ -535,7 +529,7 @@ abbr {
   display: block;
   margin-bottom: 22px;
   color: rgba(255, 255, 255, 0.72);
-  font-size: 0.84rem;
+  font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -555,7 +549,7 @@ abbr {
 .award-list small {
   margin-top: 6px;
   opacity: 0.76;
-  font-size: 0.83rem;
+  font-size: 0.9rem;
   line-height: 1.4;
 }
 
@@ -565,7 +559,7 @@ footer {
   padding-top: 22px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.86rem;
+  font-size: 0.92rem;
 }
 
 @media (max-width: 800px) {
@@ -612,14 +606,11 @@ footer {
     border-top: 1px solid var(--line);
   }
 
-  .hero h2 {
-    font-size: clamp(2.3rem, 8vw, 3rem);
-  }
 }
 
 @media (max-width: 620px) {
   body {
-    font-size: 15px;
+    font-size: 16px;
   }
 
   .page-shell {
@@ -639,7 +630,7 @@ footer {
     right: -6px;
     bottom: 9px;
     padding: 3px 7px;
-    font-size: 0.78rem;
+    font-size: 0.9rem;
   }
 
   .identity h1 {
@@ -648,22 +639,22 @@ footer {
 
   .identity p {
     margin-top: 6px;
-    font-size: 0.84rem;
+    font-size: 0.92rem;
   }
 
   .identity .chinese-name {
-    font-size: 0.86rem;
+    font-size: 0.92rem;
   }
 
   .contact-list {
     gap: 7px;
-    font-size: 0.84rem;
+    font-size: 0.9rem;
   }
 
   nav {
     justify-content: space-between;
     gap: 7px 9px;
-    font-size: 0.84rem;
+    font-size: 0.9rem;
   }
 
   nav span {
@@ -672,11 +663,6 @@ footer {
 
   .hero {
     padding-bottom: 50px;
-  }
-
-  .hero h2 {
-    margin: 13px 0 21px;
-    font-size: clamp(2.15rem, 10vw, 2.7rem);
   }
 
   .hero-copy {
