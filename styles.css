@@ -233,7 +233,8 @@ p {
   margin-bottom: 18px;
 }
 
-.hero-copy {
+.hero-copy,
+.hero-bio {
   max-width: 680px;
   color: #344748;
   font-size: 1.12rem;
@@ -241,9 +242,7 @@ p {
 }
 
 .hero-bio {
-  max-width: 680px;
   margin-top: 16px;
-  color: var(--muted);
 }
 
 .hero-actions {
